@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" type="logo" href="images/superdaddy-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>SuperDaddy - About</title>
+   <link rel="stylesheet" href="styles.css" id="styleSheet"> 
+</head>
+
+<body>
+
+  <div class="aboutBG">
+
+    <nav class="nav-bar">
+      <div class="logo">
+        <img src="images/logo.png" alt="logo">
+       </div>
+      <div class="menu-toggle">
+        <i class="fa fa-bars"></i>
+      </div>
+      <ul class="nav-links">
+        <li><a href='index.html'>Home</a></li>
+        <li><a class='active' href='/about.html'>About</a></li>
+        <li><a href='menu.html'>Menu</a></li>
+        <li><a href='contacts.html'>Contact</a></li>
+      </ul>
+    </nav>
+    
+    <section class="aboutpage">
+
+        <main>
+            <section class="abt-content">
+                <h2 class="abt-h2">Our Story</h2>
+                <p class="abt-p">Super Daddy was born from a passion for handcrafted milk tea creations<br>that burst with flavor and quality. We use only the finest ingredients<br>to bring you a delightful selection of classic and innovative milk tea beverages.</p>
+                <h2 class="abt-h2">Our Mission</h2>
+                <p class="abt-p">Our mission is to be your go-to destination for a satisfying<br> and enjoyable beverage experience. Whether you're craving a quick pick-me-up<br> or a delicious treat to share with friends, we've got something for<br> everyone.</p>
+                <h2 class="abt-h2">Our Values</h2>
+                <ul class="abt-ul">
+                    <li class="abt-li">Using high-quality ingredients</li>
+                    <li class="abt-li">Offering creative flavor combinations</li>
+                    <li class="abt-li">Providing exceptional customer service</li>
+                    <li class="abt-li">Creating a welcoming atmosphere for everyone</li>
+                </ul>
+        
+                <p class="abt-p1">"We're passionate about milk tea, and we can't wait to share our passion with you !"</p>
+            </section>
+          </main>
+    </section>
+
+  </div>
+
+
+  <footer class="all-footer">
+    <p> &#169; 2024 SuperDaddy. Bertoldo, M. | Martin, S. | Roflo, D. All rights reserved. </p>
+  </footer>
+  
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('mobile-menu');
+    });
+  </script>
+
+</body>
+</html>

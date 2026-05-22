@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" type="logo" href="images/superdaddy-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>SuperDaddy - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <section class="homepage">
+   <div class="homeBG">
+     <nav class="nav-bar">
+       <div class="logo">
+           <img src="images/logo.png" alt="logo">
+       </div>
+       <div class="menu-toggle">
+         <span>&#9776;</span>
+       </div>
+       <ul class="nav-links">
+         <li><a class='active' href='/'>Home</a></li>
+         <li><a href='about.html'>About</a></li>
+         <li><a href='menu.html'>Menu</a></li>
+         <li><a href='contacts.html'>Contact</a></li>
+       </ul>
+     </nav>
+
+
+     <div class="section-text">    
+         <div class="homevid">
+           <video autoplay loop muted playsinline>
+             <source src="images/home video/SuperDaddy Blueberry Cheesecake Frappe Video(1080p).mp4" type="video/mp4">
+           </video>
+         </div>
+
+
+
+         <div class="header-text">
+           <h1 class="section-text-h1">Enjoy Your <br>Milk Tea with<br>SuperDaddy</h1>
+           <p class="section-text-p1">Indulge in our delicious milk teas crafted with love and care</p>
+
+           <div class="menu-btn-shortcut"> 
+            <a class='menu_btn_text' href='menu.html'>Browse Menu</a>
+          </div>
+         </div>    
+       </div> 
+
+         </div>
+     </div>
+  </section>
+
+
+
+
+
+   <footer class="all-footer">
+     <p>&#169; 2024 SuperDaddy. Bertoldo, M. | Martin, S. | Roflo, D. All rights reserved.</p>
+   </footer>
+
+
+
+  <script>
+   document.querySelector('.menu-toggle').addEventListener('click', function() {
+     document.querySelector('.nav-links').classList.toggle('mobile-menu');
+   });
+ </script>
+ </body>
+ 
+</html>

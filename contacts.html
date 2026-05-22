@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" type="logo" href="images/superdaddy-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>SuperDaddy - Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="contact-body">
+
+  <div class="contactBG">
+
+    <nav class="nav-bar">
+      <div class="logo">
+        <img src="images/logo.png" alt="logo">
+      </div>
+      <div class="menu-toggle">
+        <i class="fa fa-bars"></i>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href='about.html'>About</a></li>
+        <li><a href='menu.html'>Menu</a></li>
+        <li><a class='active' href='contacts.html'>Contact</a></li>
+      </ul>
+    </nav>
+    
+    <section class="contactpage">
+        
+        <div class="contact">
+            <div class="contact-details">
+                <h2>Contact Us!</h2>
+                <p><strong>Hours:</strong> <p>Mon-Fri 9:00 AM - 10:00 PM</p></p>
+                <p><strong>Address:</strong> <p>10 Pacheco Street, Balubaran, Valenzuela City</p></p>
+                <p><a href="https://wa.me/+639992362222"><strong>Phone:</strong> <p style="text-decoration: underline;">(+63)  999 236 2222</p></a></p>
+                <p><a href="mailto:superdaddypacheco@gmail.com"><strong>Email:</strong> <p style="text-decoration: underline;">superdaddypacheco@gmail.com</p></a></p>
+                <p><a href="https://web.facebook.com/profile.php?id=100084171696384"><strong>Facebook Page:</strong><p style="text-decoration: underline;">SuperDaddy - Pacheco Balubaran, Valenzuela</p></a></p>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send a Message</h2>
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+            <div class="contact-map">
+                <h2>Need Directions?</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.2053046507667!2d120.96581757406476!3d14.700978774613331!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b307cdba956d%3A0x2a7852e6a4bda866!2s10%20Pacheco%20Street%20Balubaran%20Valenzuela%20City!5e0!3m2!1sen!2sph!4v1716590597924!5m2!1sen!2sph" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+    </section>
+    
+  </div>
+  
+  <footer class="all-footer">
+    <p>&#169; 2024 SuperDaddy. Bertoldo, M. | Martin, S. | Roflo, D. All rights reserved.</p>
+  </footer>
+  
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('mobile-menu');
+    });
+  </script>
+</body>
+</html>
